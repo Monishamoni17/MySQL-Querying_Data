@@ -55,8 +55,6 @@ The project uses a sample employee dataset containing employee details across di
 | Total Departments | 13 |
 | Total Locations | 4 |
 | Total Tables | 3 |
-| Salary Data | Available |
-| Employee Hiring Dates | Available |
 
 ### 🏢 Database Tables
 
